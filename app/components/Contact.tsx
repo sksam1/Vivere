@@ -96,7 +96,7 @@ export default function Contact() {
           <p role="status" aria-live="polite" className="sr-only">
             {status === "sending" && "Sending your inquiry."}
             {status === "done" &&
-              `Message received. Thank you, ${form.name.split(" ")[0] || "friend"}. We will reply within a day.`}
+              `Message received. Thank you for your inquiry, ${form.name.split(" ")[0] || "friend"}. I will be in touch.`}
             {status === "error" &&
               (notice ?? "Something went wrong. Please try again.")}
             {status === "idle" &&
@@ -116,8 +116,8 @@ export default function Contact() {
                   Message received
                 </h3>
                 <p className="mt-4 max-w-sm leading-relaxed text-marble-dim">
-                  Thank you, {form.name.split(" ")[0] || "friend"}. I read every
-                  note and will reply within a day. Press on.
+                  Thank you for your inquiry, {form.name.split(" ")[0] || "friend"}.
+                  I will be in touch. Press on.
                 </p>
               </motion.div>
             ) : (
