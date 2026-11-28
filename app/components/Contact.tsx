@@ -117,7 +117,7 @@ export default function Contact() {
                 </h3>
                 <p className="mt-4 max-w-sm leading-relaxed text-marble-dim">
                   Thank you for your inquiry, {form.name.split(" ")[0] || "friend"}.
-                  I will be in touch. Press on.
+                  I will be in touch.
                 </p>
               </motion.div>
             ) : (
