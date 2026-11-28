@@ -203,7 +203,7 @@ export const testimonial = {
 
 export const contact = {
   title: "Begin the work.",
-  lead: "Tell me where you stand and what you are building toward. I read every note and reply within a day. No mail app required.",
+  lead: "Tell me where you stand and what you are building toward. I read every note and reply personally. No mail app required.",
   motto: "Press on. Stay the course.",
 };
 
