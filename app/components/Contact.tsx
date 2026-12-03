@@ -5,6 +5,7 @@ import { motion, AnimatePresence } from "motion/react";
 import { contact, focusOptions, site } from "../content";
 import Reveal from "./Reveal";
 import Social from "./Social";
+import { trackInquiryConversion } from "../lib/gtag";
 
 type Errors = Partial<Record<"name" | "email" | "message", string>>;
 
@@ -54,6 +55,7 @@ export default function Contact() {
         throw new Error("failed");
       }
       setStatus("done");
+      trackInquiryConversion();
     } catch {
       setStatus("error");
     }
