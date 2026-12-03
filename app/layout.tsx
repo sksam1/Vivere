@@ -3,6 +3,8 @@ import { Cinzel, EB_Garamond } from "next/font/google";
 import "./globals.css";
 import { site } from "./content";
 import SmoothScroll from "./components/SmoothScroll";
+import Script from "next/script";
+import { GOOGLE_ADS_ID } from "./lib/gtag";
 
 const cinzel = Cinzel({
   variable: "--font-cinzel",
@@ -67,6 +69,17 @@ export default function RootLayout({
       <body className="min-h-full bg-obsidian text-marble">
         <div className="grain" aria-hidden="true" />
         <SmoothScroll>{children}</SmoothScroll>
+        {/* Google tag for Google Ads measurement. See app/lib/gtag.ts. */}
+        <Script
+          src={`https://www.googletagmanager.com/gtag/js?id=${GOOGLE_ADS_ID}`}
+          strategy="afterInteractive"
+        />
+        <Script id="google-tag" strategy="afterInteractive">
+          {`window.dataLayer = window.dataLayer || [];
+function gtag(){dataLayer.push(arguments);}
+gtag('js', new Date());
+gtag('config', '${GOOGLE_ADS_ID}');`}
+        </Script>
       </body>
     </html>
   );

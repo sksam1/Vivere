@@ -474,6 +474,7 @@ export const disclosures = {
         "All biomarker data, health information, and personal detail shared in coaching is confidential.",
         "Nothing is shared with third parties without your written permission.",
         "The one exception is a disclosure of intent to harm yourself or another person, which carries a mandatory reporting duty.",
+        "This website uses a Google advertising tag, which sets cookies, to measure whether ads lead to inquiries. Nothing you type into the contact form is sent to Google.",
       ],
     },
     {
