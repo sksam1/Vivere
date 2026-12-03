@@ -398,36 +398,26 @@ export const modalities = {
     },
     {
       n: "02",
-      name: "Hyperbaric Oxygen Therapy",
-      body: "Breathing oxygen-enriched air inside a pressurized chamber. Sessions run 60 to 90 minutes, used as a recovery and mental clarity practice.",
-    },
-    {
-      n: "03",
       name: "Red Light Therapy",
       body: "Red and near-infrared light panels, 10 to 20 minutes, no downtime. Commonly used to support recovery and sleep quality.",
     },
     {
-      n: "04",
+      n: "03",
       name: "Infrared Sauna",
       body: "Heats the body directly rather than the air, so sessions run longer at lower temperatures. 30 to 45 minutes, and often paired with red light.",
     },
     {
-      n: "05",
+      n: "04",
       name: "Sauna and Cold Plunge",
       body: "Alternating heat and cold across two or three rounds. We guide the breathing and the timing. Most clients get more out of this than any other practice on the list.",
     },
     {
-      n: "06",
-      name: "IV Infusions",
-      body: "Hydration, vitamins, and minerals administered by a registered nurse at a licensed clinic. 30 to 45 minutes.",
-    },
-    {
-      n: "07",
+      n: "05",
       name: "Compression Legs",
       body: "Inflatable sleeves that apply sequenced pressure from the foot upward. Sessions run 20 to 30 minutes, commonly used after long training days or travel.",
     },
     {
-      n: "08",
+      n: "06",
       name: "Acupuncture and Dry Needling",
       body: "Fine needles used for muscular tension, mobility, and stress. Sessions run 45 to 60 minutes.",
     },
@@ -465,7 +455,7 @@ export const disclosures = {
     {
       title: "Recovery practices",
       items: [
-        "Cryotherapy, hyperbaric oxygen, sauna, cold plunge, IV infusions, and acupuncture are all optional, and all pursued through licensed or certified facilities.",
+        "Cryotherapy, red light, sauna, cold plunge, compression, and acupuncture are all optional, and all pursued through licensed or certified facilities.",
         "Samuel provides education and referrals. He does not supervise, prescribe, or administer any of them.",
         "You are responsible for disclosing your medical conditions to those providers before use.",
         "You assume full responsibility for any injury or adverse event connected to their use, and no specific outcome is guaranteed.",
