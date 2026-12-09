@@ -135,7 +135,7 @@ export const tracks: {
   b: { label: string; name: string; weight: string; badge: string; items: TrackItem[] };
 } = {
   headline: ["Choose your track.", "Keep the same standard."],
-  lead: "Track A is the foundation. Track B is for those who want the edge carried into business and teams.",
+  lead: "Track A is the foundation. Track B is for those who want the edge carried into business and leadership.",
   a: {
     label: "Track A",
     name: "Core",
@@ -171,10 +171,6 @@ export const tracks: {
       {
         title: "Bi-Weekly Executive",
         body: "For founders and leaders who need health and performance in the same room.",
-      },
-      {
-        title: "Teams & Guest Speaking",
-        body: "The keynote version of Three Disciplines. Brings discipline culture to organizations.",
       },
     ],
   },
@@ -217,7 +213,6 @@ export const focusOptions = [
   "Mindset",
   "Habits",
   "Faith",
-  "Speaking",
 ] as const;
 
 /* ------------------------------------------------------------------ *
