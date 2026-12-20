@@ -17,7 +17,7 @@ export const site = {
   email: "hello@viverehumanperformance.com", // owner inbox
   motto: "Press on. Stay the course.",
   social: {
-    instagram: "https://www.instagram.com/ks_samuel1/",
+    instagram: "https://www.instagram.com/ks_sam1/",
     linkedin: "https://www.linkedin.com/in/samuel-korgi/",
   },
 };
