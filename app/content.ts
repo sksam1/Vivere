@@ -169,10 +169,6 @@ export const tracks: {
     badge: "Edge",
     items: [
       {
-        title: "Bi-Weekly Executive",
-        body: "For founders and leaders who need health and performance in the same room.",
-      },
-      {
         title: "Teams & Guest Speaking",
         body: "The keynote version of Three Disciplines. Brings discipline culture to organizations.",
       },
